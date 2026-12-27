@@ -106,6 +106,12 @@ extern "C" {
             #   define __EMB_CONFIG_BTN_DEFAULT_DOUBLE_CLICK_MS__       50U
             #endif
 
+            // <o> Combination Window (ms) <10-500>
+            // <i> Maximum time between the first and last member presses.
+            #ifndef __EMB_CONFIG_BTN_DEFAULT_COMBO_WINDOW_MS__
+            #   define __EMB_CONFIG_BTN_DEFAULT_COMBO_WINDOW_MS__       100U
+            #endif
+
             // <o> Long-Press Threshold (ms) <100-5000>
             // <i> Hold duration to trigger LONG_PRESS event.
             #ifndef __EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_MS__

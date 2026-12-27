@@ -120,7 +120,6 @@ extern "C" {
 /*----------------------------------------------------------------------------*
  * Helpers                                                                    *
  *----------------------------------------------------------------------------*/
-#undef _
 
 #undef __EMB_CONNECT2
 #undef __EMB_CONNECT3
@@ -143,7 +142,7 @@ extern "C" {
 #undef EMB_CONNECT
 
 #undef __MACRO_EXPANDING
-#define __MACRO_EXPANDING(...)                          __VA_ARGS__
+#define __MACRO_EXPANDING(...)      __VA_ARGS__
 
 /*!
  * \note do NOT use this macro directly
@@ -199,7 +198,33 @@ extern "C" {
             EMB_CONNECT2( EMB_CONNECT,                                          \
                           __EMB_VA_NUM_ARGS(__VA_ARGS__))(__VA_ARGS__)
 
+/*!
+ * \brief Generates an identifier using the current line number.
+ *
+ * \param[in] __name base name of the identifier.
+ * \note Repeated uses of the same base name on the same source line
+ *       produce the same identifier.
+ */
 #define EMB_SAFE_NAME(__name)       EMB_CONNECT(__,__name,__LINE__)
+
+
+/*!
+ * \brief A macro to safely invode a function pointer
+ * 
+ * \param[in] __FUNC_PTR the target function pointer
+ * \param[in] ... an optional parameter list
+ */
+#define EMB_INVOKE(__FUNC_PTR, ...)                                             \
+                ((NULL == (__FUNC_PTR)) ? 0 : ((*(__FUNC_PTR))(__VA_ARGS__)))
+
+/*!
+ * \brief A macro to safely call a function pointer that has no return value
+ * 
+ * \param[in] __FUNC_PTR the target function pointer
+ * \param[in] ... an optional parameter list
+ */
+#define EMB_INVOKE_RT_VOID(__FUNC_PTR, ...)                                     \
+                if (NULL != (__FUNC_PTR)) (*(__FUNC_PTR))(__VA_ARGS__)
 
 
 #undef __emb_using1

@@ -12,6 +12,7 @@
 | `__EMB_CONFIG_BTN_DEFAULT_DEBOUNCE_MS__` | 20 | 10–50 | 消抖所需的稳定时间 |
 | `__EMB_CONFIG_BTN_DEFAULT_CLICK_MS__` | 30 | 20–1000 | 单次点击判定的最长时间 |
 | `__EMB_CONFIG_BTN_DEFAULT_DOUBLE_CLICK_MS__` | 50 | 20–1000 | 两次点击归为双击的时间窗口 |
+| `__EMB_CONFIG_BTN_DEFAULT_COMBO_WINDOW_MS__` | 100 | 10–500 | 组合键中第一个与最后一个成员按下的最大时间差 |
 | `__EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_MS__` | 1000 | 100–5000 | 持续按下达到长按条件的时间阈值 |
 | `__EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_REPEAT_MS__` | 500 | 10–2000 | 长按持续期间重复事件的目标间隔 |
 

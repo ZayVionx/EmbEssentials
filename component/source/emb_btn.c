@@ -17,13 +17,78 @@
 ****************************************************************************/
 
 /*============================ INCLUDES ======================================*/
-#include "emb_btn.h"
+#include "component/include/emb_btn.h"
+#include "emb_config.h"
+#include "emb_common.h"
 
 /*============================ MACROS ========================================*/
+
+#undef EMB_BTN_LOG_TAG
+#define EMB_BTN_LOG_TAG         "EMB_BTN"
+
 /*============================ MACROFIED FUNCTIONS ===========================*/
 /*============================ TYPES =========================================*/
 /*============================ GLOBAL VARIABLES ==============================*/
 /*============================ LOCAL VARIABLES ===============================*/
 /*============================ PROTOTYPES ====================================*/
 /*============================ IMPLEMENTATION ================================*/
+
+bool emb_btn_init(emb_btn_msg_t *ptBuffer, uint32_t wCapacity)
+{
+
+}
+
+emb_btn_cfg_t emb_btn_default_cfg(void)
+{
+
+}
+
+bool emb_btn_register(emb_btn_t *ptThis, const emb_btn_cfg_t *ptCFG)
+{
+
+}
+
+bool emb_btn_register_combo(emb_btn_combo_t     *ptThis,
+                            const emb_btn_cfg_t *ptCFG,
+                            emb_btn_t *const    *pptMembers,
+                            uint8_t              chMemberCount)
+{
+    
+}
+
+
+void emb_btn_scan(void)
+{
+
+}
+
+bool emb_btn_get_event(emb_btn_msg_t *ptMsg)
+{
+
+}
+
+
+
+void emb_btn_enable_event(emb_btn_t *ptThis, uint8_t chMask)
+{
+
+}
+
+void emb_btn_disable_event(emb_btn_t *ptThis, uint8_t chMask)
+{
+
+}
+
+
+
+bool emb_btn_is_pressed(const emb_btn_t *ptThis)
+{
+
+}
+
+bool emb_btn_is_holding(const emb_btn_t *ptThis)
+{
+
+}
+
 /*============================ END ===========================================*/
