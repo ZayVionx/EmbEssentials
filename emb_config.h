@@ -34,14 +34,14 @@ extern "C" {
 
 // <q> Enable Assertions
 // <i> Enables runtime assertion checks using emb_assert().
-// <d> 1
+// <i> Default: 1
 #ifndef __EMB_CONFIG_ASSERT_ENABLE__
 #   define __EMB_CONFIG_ASSERT_ENABLE__                     1
 #endif
 
 // <q> Enable Logging
 // <i> Enables diagnostic log output.
-// <d> 1
+// <i> Default: 1
 #ifndef __EMB_CONFIG_LOG_ENABLE__
 #   define __EMB_CONFIG_LOG_ENABLE__                        1
 #endif
@@ -49,7 +49,7 @@ extern "C" {
 // <q> Enable ANSI Colors
 // <i> Enables ANSI escape sequences in diagnostic output.
 // <i> Disable if the output terminal does not support ANSI colors.
-// <d> 1
+// <i> Default: 1
 #ifndef __EMB_CONFIG_ANSI_COLOR_ENABLE__
 #   define __EMB_CONFIG_ANSI_COLOR_ENABLE__                 1
 #endif
@@ -67,7 +67,7 @@ extern "C" {
 // <i> Requires platform-specific critical section macros.
 // <i> See PORT CONFIGURATION in this file for details.
 // <i> Disable only if concurrent access is otherwise prevented.
-// <d> 0
+// <i> Default: 0
 #ifndef __EMB_CONFIG_CRITICAL_ENABLE__
 #   define __EMB_CONFIG_CRITICAL_ENABLE__                   0
 #endif
@@ -83,10 +83,10 @@ extern "C" {
 // <h> Button (EMB_BTN)
 // <i> Configures the scan period and default button timing parameters.
 
-// <o> Scan Period [ms] <1..20>
+// <o> Scan Period [ms] <1-20>
 // <i> Specifies the scan period used for button timing calculations.
 // <i> The application must call emb_btn_scan() at this interval.
-// <d> 1
+// <i> Default: 1
 #ifndef __EMB_CONFIG_BTN_SCAN_PERIOD_MS__
 #   define __EMB_CONFIG_BTN_SCAN_PERIOD_MS__                1U
 #endif
@@ -94,47 +94,47 @@ extern "C" {
 // <h> Default Timing Parameters
 // <i> Specifies the default timing parameters for button instances.
 
-// <o> Debounce Time [ms] <10..50>
+// <o> Debounce Time [ms] <10-50>
 // <i> Specifies the time required for the input state to stabilize.
-// <d> 20
+// <i> Default: 20
 #ifndef __EMB_CONFIG_BTN_DEFAULT_DEBOUNCE_MS__
 #   define __EMB_CONFIG_BTN_DEFAULT_DEBOUNCE_MS__           20U
 #endif
 
-// <o> Click Window [ms] <20..1000>
+// <o> Click Window [ms] <20-1000>
 // <i> Specifies the maximum press duration recognized as a click.
-// <d> 300
+// <i> Default: 300
 #ifndef __EMB_CONFIG_BTN_DEFAULT_CLICK_MS__
 #   define __EMB_CONFIG_BTN_DEFAULT_CLICK_MS__              300U
 #endif
 
-// <o> Double-Click Window [ms] <20..1000>
+// <o> Double-Click Window [ms] <20-1000>
 // <i> Specifies the maximum interval between two clicks.
-// <d> 300
+// <i> Default: 300
 #ifndef __EMB_CONFIG_BTN_DEFAULT_DOUBLE_CLICK_MS__
 #   define __EMB_CONFIG_BTN_DEFAULT_DOUBLE_CLICK_MS__       300U
 #endif
 
-// <o> Combination Window [ms] <10..500>
+// <o> Combination Window [ms] <10-500>
 // <i> Specifies the maximum interval between the first and last
 // <i> button presses in a combination.
-// <d> 100
+// <i> Default: 100
 #ifndef __EMB_CONFIG_BTN_DEFAULT_COMBO_WINDOW_MS__
 #   define __EMB_CONFIG_BTN_DEFAULT_COMBO_WINDOW_MS__       100U
 #endif
 
-// <o> Long-Press Threshold [ms] <100..10000>
+// <o> Long-Press Threshold [ms] <100-10000>
 // <i> Specifies how long a button must remain pressed before
 // <i> a long-press event is generated.
-// <d> 1000
+// <i> Default: 1000
 #ifndef __EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_MS__
 #   define __EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_MS__         1000U
 #endif
 
-// <o> Long-Press Repeat Interval [ms] <10..2000>
+// <o> Long-Press Repeat Interval [ms] <10-2000>
 // <i> Specifies the interval between successive repeat events
 // <i> while the button remains pressed.
-// <d> 200
+// <i> Default: 200
 #ifndef __EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_REPEAT_MS__
 #   define __EMB_CONFIG_BTN_DEFAULT_LONG_PRESS_REPEAT_MS__  200U
 #endif
