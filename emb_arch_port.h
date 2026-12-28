@@ -215,7 +215,8 @@ extern "C" {
 #   if defined(EMB_PORT_ALIGNOF)
 #       define EMB_ALIGNOF(type)            EMB_PORT_ALIGNOF(type)
 #   else
-#       error "Please configure EMB_PORT_ALIGNOF(type) in emb_config.h "
+    #   error "No alignment operator available. "                               \
+              "Define EMB_PORT_ALIGNOF(type) in emb_config.h."
 #   endif
 #endif
 
