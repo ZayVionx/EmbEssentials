@@ -80,9 +80,11 @@ extern "C" {
         // <i> CRITICAL: This defines the time-base for all temporal filters.
         #ifndef __EMB_CONFIG_BTN_SCAN_PERIOD_MS__
         #   define __EMB_CONFIG_BTN_SCAN_PERIOD_MS__        1U
-        #       if (__EMB_CONFIG_BTN_SCAN_PERIOD_MS__ == 0U || __EMB_CONFIG_BTN_SCAN_PERIOD_MS__ > 20U)
-        #       error "__EMB_CONFIG_BTN_SCAN_PERIOD_MS__ must be within [1, 20] ms."
-        #       endif
+        #endif
+        
+        #if (__EMB_CONFIG_BTN_SCAN_PERIOD_MS__ == 0U) ||                        \
+            (__EMB_CONFIG_BTN_SCAN_PERIOD_MS__ > 20U)
+        #   error "__EMB_CONFIG_BTN_SCAN_PERIOD_MS__ must be within [1, 20] ms."
         #endif
 
         // <h> Temporal Filter Defaults

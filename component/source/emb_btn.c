@@ -33,6 +33,9 @@
 /*============================ PROTOTYPES ====================================*/
 /*============================ IMPLEMENTATION ================================*/
 
+/*-------------------------------------------------*
+ *                 Initialization                  *
+ *-------------------------------------------------*/
 bool emb_btn_init(emb_btn_msg_t *ptBuffer, uint32_t wCapacity)
 {
 
@@ -57,6 +60,9 @@ bool emb_btn_register_combo(emb_btn_combo_t     *ptThis,
 }
 
 
+/*-------------------------------------------------*
+ *                   Processing                    *
+ *-------------------------------------------------*/
 void emb_btn_scan(void)
 {
 
@@ -68,7 +74,9 @@ bool emb_btn_get_event(emb_btn_msg_t *ptMsg)
 }
 
 
-
+/*-------------------------------------------------*
+ *                     Control                     *
+ *-------------------------------------------------*/
 void emb_btn_enable_event(emb_btn_t *ptThis, uint8_t chMask)
 {
 
@@ -80,7 +88,9 @@ void emb_btn_disable_event(emb_btn_t *ptThis, uint8_t chMask)
 }
 
 
-
+/*-------------------------------------------------*
+ *                     Status                      *
+ *-------------------------------------------------*/
 bool emb_btn_is_pressed(const emb_btn_t *ptThis)
 {
 
